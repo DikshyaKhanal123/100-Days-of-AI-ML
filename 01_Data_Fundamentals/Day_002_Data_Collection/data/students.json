@@ -1,0 +1,10 @@
+{
+    "name": "Ram",
+    "age": 21,
+    "marks": 85,
+    "subjects": [
+        "Python",
+        "Mathematics",
+        "DBMS"
+    ]
+}
